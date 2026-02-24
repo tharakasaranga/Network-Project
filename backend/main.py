@@ -1,3 +1,6 @@
+import shared.http_session
+import shared.transport
+import shared.session
 try:
     from backend.network.tcp_server import start_master
 except ModuleNotFoundError:
